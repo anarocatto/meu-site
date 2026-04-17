@@ -1,0 +1,167 @@
+/* Configurações Gerais do Corpo */
+body {
+    font-family: 'Georgia', serif; 
+    background-color: #fffafb; 
+    margin: 0;
+    line-height: 1.8;
+    color: #5d4a4a; 
+}
+
+/* Menu de Navegação Superior */
+.menu {
+    background-color: rgba(255, 255, 255, 0.9); 
+    text-align: center;
+    padding: 15px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid #fce4ec; 
+}
+
+.menu ul {
+    list-style: none; /* Tira as bolinhas padrão da lista do menu */
+    padding: 0;       /* Remove o espaçamento interno padrão */
+    margin: 0;        /* Remove a margem externa padrão */
+}
+
+.menu ul li {
+    display: inline;
+    margin: 0 20px;
+}
+
+.menu a {
+    color: #d81b60; 
+    text-decoration: none;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase; 
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #ad1457; 
+}
+
+/* Banner de Boas-vindas (Hero) */
+.hero {
+    margin-top: 80px; /* Empurra o banner para baixo do menu */
+    height: 30vw; /* Ajusta a altura da seção pela largura da tela */
+    
+    /* Caminho para a sua imagem personalizada */
+    background: url('img/banner.png'); 
+    background-size: contain; /* Faz a imagem caber 100% sem cortar */
+    background-repeat: no-repeat; /* Impede que a imagem se duplique */
+    background-position: top center; /* Centraliza a imagem no topo */
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.2);
+}
+
+/* Ajuste do banner para telas de celular */
+@media (max-width: 768px) {
+    .hero {
+        margin-top: 75px;
+        height: 45vw;
+    }
+}
+
+.hero h1 {
+    font-size: 3em;
+    font-style: italic;
+}
+
+/* Estilo da Seção Sobre */
+.sobre {
+    padding: 100px 20px;
+    background-color: #ffffff;
+}
+
+.container-sobre {
+    display: flex;             /* Coloca os itens (foto e texto) lado a lado */
+    align-items: center;       /* Centraliza os itens verticalmente */
+    justify-content: center;   /* Centraliza os itens horizontalmente */
+    gap: 50px;                 /* Cria um espaço de 50px entre a foto e o texto */
+    max-width: 1000px;         /* Define uma largura máxima para não esticar muito em telas grandes */
+    margin: 0 auto;            /* Centraliza o container na tela */
+}
+
+.sobre-imagem  img { 
+    width: 250px; /* Altere este valor para o tamanho que você preferir */
+    height: auto; /* Mantém a proporção da foto para não amassar */
+    border-radius: 50% 50% 0 0; 
+    border: 8px solid #fce4ec; 
+    box-shadow: 0 10px 20px rgba(216, 27, 96, 0.1);
+}
+
+.sobre-texto h2 { 
+    font-size: 1.1em; /* Aumenta o tamanho da fonte.
+     Você pode testar valores como 1.2em, 1.3em ou usar pixels como 18px */
+    color: #c2185b;
+    border-bottom: 2px solid #f8bbd0; 
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* Estilo dos Cards de Posts */
+.posts-container h2 {
+    text-align: center;
+    color: #ad1457;
+    margin-bottom: 50px;
+}
+
+.blog-grid {
+    display: grid; /* Ativa o sistema de grid para organizar os posts */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Cria colunas responsivas que se adaptam ao tamanho da tela */
+    gap: 30px; /* Espaçamento entre os cartões de post */
+    max-width: 1000px; /* Largura máxima para manter o layout centralizado */
+    margin: 0 auto; /* Centraliza o grid na página */
+    padding: 0 20px; /* Dá um respiro nas laterais */
+}
+
+.post-card {
+    background: #fff;
+    border-radius: 20px; 
+    box-shadow: 0 8px 25px rgba(248, 187, 208, 0.3); 
+    overflow: hidden;
+    transition: 0.4s ease;
+    border: 1px solid #fce4ec;
+}
+
+.post-card:hover {
+    transform: translateY(-8px);
+}
+
+.post-card img {
+    width: 100%; /* Faz a imagem ocupar toda a largura do cartão */
+    height: auto; /* Mantém a proporção da imagem para não distorcer */
+    display: block; /* Remove espaços em branco extras abaixo da imagem */
+}
+
+.post-card h3, 
+.post-card p {
+    padding: 0 20px; /* Adiciona um espaço interno para o texto não colar nas bordas do cartão */
+}
+
+.btn-ler {
+    color: #d81b60;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9em;
+    padding: 0 20px; /* Mantém o texto do botão alinhado com o resto */
+    margin-bottom: 20px; /* Espaço extra embaixo do botão para não colar no fundo do card */
+    display: inline-block; /* Permite que as margens funcionem no link */
+}
+
+/* Estilo do Rodapé */
+footer {
+    background-color: #fce4ec; 
+    color: #880e4f;
+    text-align: center;
+    padding: 40px;
+    margin-top: 60px;
+}
